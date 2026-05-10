@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CMDB Interactive Test</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+    
+    <div class="app-container">
+        <header id="app-header" class="header hidden">
+            <h1>CMDB Practice Test</h1>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <p class="progress-text">Question <span id="current-q">1</span> of <span id="total-q">0</span></p>
+        </header>
+
+        <div id="welcome-area" class="welcome-area">
+            <h2>ServiceNow Data Foundation Dump by Parth</h2>
+            <p>Welcome to your CMDB Practice Test. Ready to test your knowledge?</p>
+            <button id="start-btn" class="btn btn-primary mt-4">Start Quiz</button>
+        </div>
+
+        <main id="quiz-area" class="quiz-area hidden">
+            <div class="question-card">
+                <div id="question-text" class="question-text">Loading question...</div>
+                <div id="options-container" class="options-container">
+                    <!-- Options injected here via JS -->
+                </div>
+            </div>
+            
+            <div id="feedback-panel" class="feedback-panel hidden">
+                <div class="feedback-icon" id="feedback-icon"></div>
+                <div class="feedback-text-container">
+                    <h3 id="feedback-title">Correct!</h3>
+                    <div id="feedback-explanation" class="feedback-explanation">
+                        <!-- Shows the actual Correct Answer text if wrong -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button id="check-btn" class="btn btn-primary" disabled>Check Answer</button>
+                <button id="next-btn" class="btn btn-secondary hidden">Next Question <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+            </div>
+        </main>
+        
+        <div id="results-area" class="results-area hidden">
+            <div class="results-card">
+                <h2>Test Completed!</h2>
+                <div class="score-circle">
+                    <span id="final-score">0%</span>
+                </div>
+                <p>You answered <span id="correct-count">0</span> out of <span id="total-count">0</span> correctly.</p>
+                <button id="restart-btn" class="btn btn-primary mt-4">Restart Test</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,666 @@
+Question 1:
+An organization needs to maintain non-discoverable attributes, such as warranty expiration
+dates, for hardware CIs. These attributes are not updated by automated discovery tools.
+What method ensures these attributes are accurately maintained for all CIs?
+Options:
+A. Use a scheduled data import to update the attributes from an external source
+B. Create a new CI class specifically for non-discoverable attributes
+C. Use the CMDB Reconciliation Engine to update the attributes
+Correct Answer:
+ A. Use a scheduled data import to update the attributes from an external source
+Question 2 of 75
+Question:
+A Configuration Manager is managing a CI class in the CMDB. The identification rule(s) needs an
+update.
+Where can the Configuration Manager view and configure the existing identification rule(s) for
+the class?
+Options:
+A. CI Class Manager
+B. API Integrations
+C. CI Identifiers module
+D. IRE Application
+Correct Answers:
+ A. CI Class Manager
+ C. CI Identifiers module
+Question 3 of 75
+Question:
+Which default user groups are available when setting up a CMDB Data Manager policy and
+specifying the task assignment with the Assignment type set to ‘User Group Field’?
+Options:
+A. Support Group
+B. Owned by Group
+C. Assignment Group
+D. Managed By Group
+Correct Answers:
+ B. Owned by Group
+ D. Managed By Group
+Question 4 of 75
+Question:
+The CMDB Administrator wants to leverage the Staleness metric from the CMDB Health
+Dashboard - Correctness Scorecard.
+Which field is used to calculate the duration of this metric?
+Options:
+A. Created (sys_created_on)
+B. Updated (sys_updated_on)
+C. Most recent discovery (last_discovery)
+D. Last modified on (last_modified)
+E. First discovered (first_discovered)
+Correct Answer:
+ B. Updated (sys_updated_on)
+Question 5 of 75
+Question:
+What is the value of using the CMDB in security operations?
+Options:
+A. Allows security team to assess and remediate an incident
+B. Enables audits and attestations across CIs
+C. Auto-resolves a vulnerability
+D. Identifies the IT infrastructure with a vulnerability
+Correct Answers:
+ A. Allows security team to assess and remediate an incident
+ D. Identifies the IT infrastructure with a vulnerability
+Question 6 of 75
+Question:
+A CMDB Administrator changes the query for the SCCM Service Graph Connector.
+What is the impact of this change?
+Options:
+A. Any updates for the SCCM Service Graph Connector will be skipped during the upgrade.
+B. Any Scheduled Jobs for the SCCM Service Graph Connector will need to be configured.
+C. The Data Source for the SCCM Service Graph Connector will be marked as Inactive.
+Correct Answer:
+ A. Any updates for the SCCM Service Graph Connector will be skipped during the
+upgrade.
+Question 7 of 75
+Question:
+What types of policies can be created within CMDB Data Manager?
+Options:
+A. De-duplication
+B. Archive
+C. Retire
+D. Reconciliation
+Correct Answers:
+ B. Archive
+ C. Retire
+Question 8 of 75
+Question:
+Drag and drop the application service type to the best description.
+Correct Matching:
+• Service Mapping (Top-down) → Recommended for mission-critical application services
+requiring a precise approach using patterns
+• Tag Based → Best fit to map cloud-native, container-based, or virtual machine
+environments
+• Service Mapping (Connection Suggestion) → Ideal for custom-built applications and
+leverages application fingerprinting to generate service maps in a timely manner
+• Dynamic CI Group → Ideal for small application services that can be easily grouped
+using filters and CMDB queries
+Question 9 of 75
+Question:
+A Windows server is reclassified from the Server table [cmdb_ci_server] to the Windows Server
+table [cmdb_ci_win_server] when processed through the Identification and Reconciliation
+Engine (IRE).
+Which process occurred?
+Options:
+A. Class Upgrade
+B. Class Downgrade
+C. Class Change
+D. Class Switch
+Correct Answer:
+ A. Class Upgrade
+Question 10 of 75
+Question:
+A CMDB Architect intends to populate the CMDB using the CSDM guidance.
+Which key stakeholders from the organization should be involved in decisions regarding
+population of the CMDB using the CSDM Crawl-Walk approach?
+Options:
+A. Business Service Manager; Technology Service Owner
+B. Application Owner; Application Service Owner
+C. Customer Service Manager; Infrastructure Manager
+Correct Answer:
+ B. Application Owner; Application Service Owner
+Question 11 of 75
+A CMDB Administrator wants to ensure all short-lived CIs that have not been discovered in
+the past week are removed. After retiring the CI records, which recommended action does
+the CMDB Administrator take?
+A. Create a delete policy
+B. Create a business rule
+C. Create a scheduled job
+ Correct Answer: A. Create a delete policy
+Question 12 of 75
+A Configuration Management Governance team is standardizing item using legacy CMDB
+status fields to CSDM life cycle status fields. Which table stores the life cycle stage
+status?
+A. Life Cycle Status [life_cycle_stage_status]
+B. Life Cycle Control [life_cycle_control]
+C. Life Cycle Stages [life_cycle_stage]
+D. Life Cycle Mapping [life_cycle_mapping]
+ Correct Answer: B. Life Cycle Control [life_cycle_control]
+Question 13 of 75
+A CMDB Administrator would like to minimize stale CIs in the CMDB. Which CMDB Health
+Dashboard scorecard displays this information?
+A. Completeness
+B. Compliance
+C. Correctness
+ Correct Answer: B. Compliance
+Question 14 of 75
+How can an administrator generate Missing Compliance Tasks?
+A. CI Class Manager
+B. CMDB Health Dashboard
+C. CMDB Workspace
+D. CMDB Data Manager
+ Correct Answer: B. CMDB Health Dashboard
+Question 15 of 75
+A company notices duplicate CI records in the CMDB. What should they do?
+A. Create a data manager duplicate task
+B. Merge duplicate CI Reconciliation Rules
+C. Create de-duplication tasks manually and remediate each
+D. Configure and run a custom de-duplication background script
+ Correct Answer: A. Create a data manager duplicate task
+Question 16 of 75
+A Windows administration team wants a grouping of CIs using CMDB groups. Which
+methods can be used? (Choose 2 options)
+A. Tag-based queries
+B. Scripted queries
+C. Encoded queries
+D. Saved queries
+ Correct Answers:
+• A. Tag-based queries
+• C. Encoded queries
+Question 17 of 75
+A CMDB Administrator seeks to understand the available tools for preventing, addressing,
+and remediating duplicate CIs. Drag and drop each feature with the corresponding
+outcome.
+Answers:
+• Certification Tasks → Can be assigned to groups for resolving duplicate CIs
+• CMDB Health Dashboard Score → Offers insight into duplicate CIs within the CMDB
+• De-Duplication Tasks → Offers a solution to resolve de-duplication tasks in bulk
+• Duplicate CI Remediator → Provides a wizard to resolve de-duplication tasks
+individually
+Question 18 of 75
+A Service Desk Manager wants to leverage the Unified Map to find active incidents or
+problems for a selected CI. Which panel will give the manager visibility and details?
+A. Related items
+B. Application services
+C. Attributes
+D. Overview
+ Correct Answer: A. Related items
+Question 19 of 75
+The CMDB Configuration Management team has successfully developed a healthy and
+trusted CMDB. They have integrated discovered infrastructure, added manually reviewed
+non-discoverable data, and made the CMDB service-aware using Service Mapping. How
+will these improvements enhance the change management process? (Choose 2 options)
+A. Ensures that no changes result in service downtime, regardless of planning or execution
+B. Provides insight into the potential impact of the change
+C. Enables auto population of the assignment group field to dynamically route changes
+D. Automatically schedules and deploys changes without human review or approval
+ Correct Answers:
+• B. Provides insight into the potential impact of the change
+• C. Enables auto population of the assignment group field to dynamically route
+changes
+Question 20 of 75
+A Configuration Management team has decided to start using multisource CMDB
+identification. Which identification engine property must be enabled?
+A. glide.identification_engine.multisource.enabled
+B. glide.identification_engine.multisource.cmdb_ci.enabled
+C. glide.identification_engine.multisource_non_cmdb_ci.enabled
+D. glide.identification_engine.multisourcequerymaxlimit
+ Correct Answer: A. glide.identification_engine.multisource.enabled
+Question 21 of 75
+A CMDB administrator has taken over management of a foundational dataset and run
+HealthScan from the ServiceNow Store. Which feature will help the administrator resolve
+issues?
+A. Playbooks can automatically track common CMDB issues and output metrics
+B. AI/ML can be installed in the instance to automatically fix issues
+C. Knowledge can help analyze and fix issues
+ Correct Answer: C. Knowledge can help analyze and fix issues
+Question 22 of 75
+A CMDB Administrator wants to ensure that only relevant CIs from managed classes will be
+shown on Incident, Problem, and Change records. Which checkbox needs to be checked in
+the CI Class Manager?
+A. Principal Class
+B. Independent
+C. Main Record
+D. Extensible
+ Correct Answer: A. Principal Class
+Question 23 of 75
+A CMDB administrator wants to ensure CSDM field mappings to work only with CMDB core
+tables. What is the next step to take after running the Enable Life Cycle field feature?
+A. Populate values in the Life Cycle Stage to match legacy values
+B. Resolve any incomplete field mappings identified in the Discrepancy Report
+C. Activate the CSDM Life Cycle field mappings
+ Correct Answer: B. Resolve any incomplete field mappings identified in the
+Discrepancy Report
+Question 24 of 75
+Drag the appropriate service to its definition
+Answers:
+• Application Service → Logical representation of a deploy system or application stack
+• Technology Management Service (Technical Service) → Published to Service Owners
+and underpins one or more business or application services
+• Business Service → Published to Business Users and underpins one or more business
+capabilities
+Question 25 of 75
+A configuration manager needs to restrict the number of classes available in a
+Configuration Item reference field on an Incident form. How does the Manager set
+Principal Classes?
+A. By using the Principal Class attribute on the CI
+B. By using the Principal Class checkbox on the CMDB Workspace
+C. By using the Principal Class checkbox on the CI Class Manager's Attributes tab for a Class
+D. By using the Principal Class checkbox on the CI Class Manager's Basic Info tab for a Class
+ Correct Answer: D. By using the Principal Class checkbox on the CI Class Manager's
+Basic Info tab for a Class
+Question 26 of 75
+A company has modeled their business applications and now wants to create affinity
+groups of skills. Which ServiceNow capability can be used?
+A. API Management
+B. Service Capability
+C. Information Object
+D. Classification
+ Correct Answer: B. Service Capability
+Question 27 of 75
+A customer wants to model their business applications and would like to capture different
+types of data that includes Personally Identifiable Information (PII) data. Which CMDB
+class should be leveraged?
+A. API Component
+B. Business Capability
+C. Information Object
+D. Data Classification
+ Correct Answer: C. Information Object
+Question 29 of 75
+How do CMDB management tools and features within the CMDB governance pillar help
+organizations manage CIs and improve service delivery? (Choose 2)
+A. Gain visibility and control
+B. Assist integration choices
+C. Reduced hardware costs
+D. Enhanced Service Management operations
+ Correct Answers:
+• A. Gain visibility and control
+• D. Enhanced Service Management operations
+Question 30 of 75
+Under various baseline Data Manager policies, what condition must a CI meet before it can
+be archived or deleted?
+A. Be fully operational and in use
+B. Be marked as critical
+C. Be retired and in end of life
+D. Be marked as inactive
+ Correct Answer: C. Be retired and in end of life
+Question 31 of 75
+Why would a CMDB Manager use CMDB 360/Multisource CMDB?
+A. To identify CI attributes from multiple data sources
+B. To ingest data from multiple data sources using Service Graph Connector(s)
+C. To populate the CMDB from multiple data sources
+D. To ingest data from multiple data sources using Import Set(s)
+ Correct Answer: A. To identify CI attributes from multiple data sources
+Question 32 of 75
+A health organization must track certain data (regulated patient information) and its
+relation to Business Applications. Which action does CSDM recommend?
+A. Work with DB admins to classify data on each database and use relationships
+B. Create fields on the Business Application record for patient information
+C. Create an Information Object to represent the patient information and link it through a
+relationship to the Business Application
+ Correct Answer: C. Create an Information Object to represent the patient information
+and link it through a relationship to the Business Application
+Question 33 of 75
+During a CMDB implementation, a team member is tasked with ensuring the accuracy and
+completeness of CI data while maintaining data quality and resolving discrepancies.
+Which role is responsible?
+A. Configuration Manager
+B. Service Owner
+C. CMDB Architect
+D. IT Asset Manager
+ Correct Answer: A. Configuration Manager
+Question 34 of 75
+Benefits of using playbooks on the CMDB Data Foundation Dashboard (Choose 2)
+A. Offers automated scripts to resolve poorly performing metrics
+B. Offers remediation templates to improve poorly performing metrics
+C. Offers remediation options to address and improve poorly performing metrics
+D. Gives insight into the downstream impacts of poorly performing metrics
+ Correct Answers:
+• C. Offers remediation options to address and improve poorly performing metrics
+• D. Gives insight into the downstream impacts of poorly performing metrics
+Question 35 of 75
+A CMDB Administrator needs to ingest relevant data from Microsoft SCCM into the CMDB.
+Which ingestion method brings the fastest time to value?
+A. Import Sets
+B. Agent Client Collector
+C. IntegrationHub ETL
+D. Service Graph Connectors
+ Correct Answer: D. Service Graph Connectors
+Question 36 of 75
+A CMDB Administrator needs insights into how their CMDB is configured according to
+ServiceNow recommended practices. Which should be used?
+A. CMDB Workspace
+B. CMDB Data Foundation Dashboard
+C. CMDB Health Dashboard
+D. CMDB Data Manager
+ Correct Answer: B. CMDB Data Foundation Dashboard
+Question 37 of 75
+A CMDB Administrator needs metrics on the alignment of product models, locations, and
+business units with best practices. Which tab of the CMDB Data Foundations Dashboard
+provides this information?
+A. Run
+B. Foundation
+C. Fix
+D. Work
+ Correct Answer: B. Foundation
+Question 38 of 75
+Identification rule scenario
+• CI1: Name matches an existing CI record
+• CI2: IP Address matches an existing CI record
+The identification rule table shows matching by:
+• serial number + serial number type
+• serial number
+• name
+• mac address + name
+No IP address rule exists.
+ Correct Answer: A. CI1 will be updated with matching record and CI2 will be inserted as
+new record
+Question 39 of 75
+Benefit of the CMDB Data Foundation Dashboard
+A. Ability to resolve certification policy tasks
+B. Provides key health-related metrics to make decisions
+C. Ability to configure health-related metrics
+ Correct Answer: B. Provides key health-related metrics to make decisions
+Question 40 of 75
+CMDB Query Builder question
+Desired outcome: display all operational CIs belonging to a specific application service.
+ Correct Answer: B
+Reason:
+• Add Application Service and Configuration Item classes
+• Configure relationship between classes
+• Define filters for application service name and operational status
+• Run query
+Question 41 of 75
+How does Event Management benefit from a properly populated CMDB? (Choose 2)
+A. Mapped services provide visibility to users consuming the service
+B. Correlation of alerts to knowledge base articles
+C. Mapped services provide visibility to the business impact of an alert
+D. Binding of alerts to specific CIs
+ Correct Answers:
+• C. Mapped services provide visibility to the business impact of an alert
+• D. Binding of alerts to specific CIs
+Question 42 of 75
+Where can a CMDB 360/Multisource CMDB Saved Query be viewed and created in CMDB
+Workspace?
+A. Saved queries window on the Insights tab
+B. Saved queries window on the CMDB 360 tab
+C. CMDB Query Builder
+D. Coverage window on the CMDB 360 tab
+ Correct Answer: B. Saved queries window on the CMDB 360 tab
+Question 43 of 75
+What types of documentation can be expected in a playbook? (Choose 2)
+A. Automated Remediations
+B. Root Cause
+C. Problem Overview
+D. Problem Analysis
+ Correct Answers:
+• C. Problem Overview
+• D. Problem Analysis
+Question 44 of 75
+Automatically onboard newly discovered data sources into CSDM Technical Service
+Groups
+Options:
+• A. Approval group
+• B. Change group
+• C. Support group
+• D. CMDB group
+ Correct Answer: C. Support group
+Question 45 of 75
+Enterprise Architect wants to track enterprise capabilities. Which CSDM 5 domain is used?
+Options:
+• A. Build and Integration (Build)
+• B. Design and Planning (Design)
+• C. Foundation
+• D. Service Consumption (Sell/Consume)
+• E. Service Delivery (Manage Technical)
+ Correct Answer: B. Design and Planning (Design)
+Question 46 of 75
+Hospital CT Scanner catalog item used by doctors to schedule scans — which CSDM
+domain should it map to?
+Options:
+• A. Design and Planning
+• B. Service Consumption (Sell/Consume)
+• C. Service Delivery
+• D. Foundation
+• E. Build and Integration
+ Correct Answer: B. Service Consumption (Sell/Consume)
+Question 47 of 75
+Lower-priority data source should update records after inactivity from higher-priority
+source
+Options:
+• A. Health Inclusion Rules
+• B. Identification Rules
+• C. Data Refresh Rules
+• D. Reconciliation Rules
+ Correct Answer: C. Data Refresh Rules
+Question 48 of 75
+Business Service Offerings depending on Application Services — what CSDM stage maps
+this relationship?
+Options:
+• A. Fly
+• B. Walk
+• C. Crawl
+• D. Run
+• E. Foundation
+ Correct Answer: D. Run
+Question 49 of 75
+Additional capabilities of Unified Map compared to Service Mapping map (Choose 2)
+Options:
+• A. Map nodes can be filtered based on user preferences
+• B. Map can be zoomed in and out
+• C. Visibility to an application and the host it is installed on
+• D. Number of levels displayed on a map can be modified
+ Correct Answers:
+• A. Map nodes can be filtered based on user preferences
+• D. Number of levels displayed on a map can be modified
+Question 50 of 75
+How are Health Inclusion Rules utilized by the IRE?
+Options:
+• A. To narrow the scope of CIs included in the identification process
+• B. To reconcile specific attributes based on data sources
+• C. To reduce the data ingested into the CMDB
+ Correct Answer: A. To narrow the scope of CIs included in the identification process
+Question 51 of 75
+Best practice prefix for all custom CMDB tables
+Options:
+• A. u_ci_cmdb
+• B. ci_cmdb
+• C. u_cmdb_ci
+• D. cmdb_ci
+ Correct Answer: C. u_cmdb_ci
+Question 52 of 75
+Managed By Group for CIs from this class
+Given:
+• CI Class Manager → Managed by Group = Enterprise IT Services
+• Technical Service Offering → Managed by Group = Windows Support
+• Change group = Change Management Team
+Question asks specifically for Managed By Group.
+ Correct Answer: B. Windows Support
+Question 53 of 75
+Relationship between an application and a server
+Options:
+• A. Application > Used by::Uses > Server
+• B. Application > Runs on::Runs > Server
+• C. Application > Uses::Used by > Server
+• D. Application > Runs::Runs On > Server
+ Correct Answer: B. Application > Runs on::Runs > Server
+Question 54 of 75
+Metrics on alignment of Technical Services and Technical Service Offerings with best
+practices — which CSDM Data Foundation Dashboard tab?
+Options:
+• A. Walk
+• B. Crawl
+• C. Fly
+• D. Run
+ Correct Answer: D. Run
+Question 55 of 75
+Preferred way to clean up CMDB duplicates
+Options:
+• A. My Tasks in Application Navigator
+• B. The de-duplication dashboard on the CMDB workspace
+• C. The de-duplication task module
+ Correct Answer: B. The de-duplication dashboard on the CMDB workspace
+Question 56 of 75
+Populate Assigned to field on Asset automatically from related Computer CI
+Options include:
+• Dot-walk field
+• Asset-CI Field Mapping module
+• Business Rule script
+ Correct Answer:
+B. Use the Asset-CI Field Mapping module to create a new rule to replicate the ‘Assigned to’
+value between the asset and associated CI
+Question 57 of 75
+Unique Locations Result percentage is low — recommended remediation
+Options:
+• A. Keep both locations
+• B. Delete duplicate without validation
+• C. Use Duplicate CI Remediator
+• D. Review both locations, update CIs with correct location and delete duplicate location
+ Correct Answer: D. Review both locations, update CIs with the correct location and
+delete the duplicate location
+Question 58 of 75
+Which field on Change Request auto-populates from selected CI referencing an
+appropriate change group?
+Options:
+• A. Assignment Group
+• B. Support Group
+• C. Managed by Group
+• D. Assigned to
+• E. Change Group
+ Correct Answer: A. Assignment Group
+Question 59 of 75
+Review specific field-to-field mappings for Service Graph Connector import
+Options:
+• A. IntegrationHub ETL
+• B. Integration Hub
+• C. CMDB Integrations Dashboard
+ Correct Answer: C. CMDB Integrations Dashboard
+Question 60 of 75
+Prevent CMDB Services without an owner using governance play
+Options:
+• A. Make Managed by mandatory
+• B. Set default value on Service Owner
+• C. Make Owned by mandatory
+ Correct Answer: C. Make the field Owned by mandatory
+Question 61 of 75
+Central location for attributes, IRE rules, and suggested relationships for classes
+Options:
+• A. CI Identifiers
+• B. CI Class Manager
+• C. CMDB Data Manager
+• D. CMDB Workspace
+ Correct Answer: B. CI Class Manager
+Question 62 of 75
+Default duration of the Staleness metric in CMDB Health Dashboard
+Options:
+• A. 24 hours
+• B. 7 days
+• C. 60 days
+• D. 30 days
+ Correct Answer: D. 30 days
+Question 63 of 75
+Configure recommended fields and generate task records when Support Group / Managed
+By Group are missing for Linux servers
+Options:
+• A. Dynamic CI groups and CMDB groups
+• B. CI Class Manager and Health Preferences
+• C. CMDB Workspace and Scheduled Jobs
+• D. Technical Service Offerings and Dynamic CI groups
+ Correct Answer: B. CI Class Manager and Health Preferences
+Question 64 of 75
+Confirm that all servers exist — which Data Manager policy type?
+Options:
+• A. Verification
+• B. Attestation
+• C. Certification
+• D. Promotion
+ Correct Answer: B. Attestation
+Question 65 of 75
+Confirm that all servers in CMDB actually exist in the data center
+Options:
+• A. Certification
+• B. Attestation
+• C. Retire
+• D. Archive
+• E. Delete
+ Correct Answer: A. Certification
+Question 66 of 75
+Match the architecture/design to the management tool
+ Correct mapping:
+• Organization-built solution using transform maps → Import Sets
+• Automated agent-based solution running patterns → Agent Client Collector
+• Automated agentless solution running patterns → ServiceNow Discovery
+• Third-party integrations from other vendors → Service Graph Connector
+• Pre-built store integration solutions that require minimal customization → Service
+Graph Connector
+Question 67 of 75
+Requirement for CMDB 360/Multisource CMDB reporting and analysis
+Options:
+• A. Reconciliation rules configured
+• B. Authorized Service Graph Connector only
+• C. ServiceNow Discovery required
+• D. CI data must go through the IRE
+ Correct Answer: D. The CI data must go through the IRE
+Question 68 of 75
+Need to verify that obsolete/non-useful data is removed
+Options:
+• A. CMDB Data Manager
+• B. CMDB Health Dashboard
+• C. De-duplication Templates
+• D. CMDB and CSDM Data Foundations Dashboard
+• E. CI Class Manager
+ Correct Answer: A. CMDB Data Manager
+Question 69 of 75
+Set a CI Class as a Principal Class — which CI Class Manager tab?
+Options:
+• A. Class Info > Attributes
+• B. Health > Attributes
+• C. Class Info > Basic Info
+ Correct Answer: C. Class Info > Basic Info
+Question 70 of 75
+Define a new CI class for new equipment while integrating properly with CMDB structure
+Options:
+• A. Edit existing class
+• B. Use Service Catalog
+• C. Create class without inheritance
+• D. Create class with proper table inheritance
+ Correct Answer: D. Create a new CI class directly in the CI Class Manager and configure
+the table inheritance to ensure it inherits from a relevant parent class
+Question 71 of 75
+Choose 2 actions that can be initiated from CMDB Workspace
+Options:
+• A. Execute ServiceNow Discovery
+• B. Create a new CMDB class
+• C. Remediate duplicate CI records
+• D. Create a CMDB Data Manager certification policy
+ Correct Answers:
+• C. Remediate duplicate CI records
+• D. Create a CMDB Data Manager certification policy
+Question 72 of 75
+Where are de-duplication tasks located in CMDB Workspace?
+Options:
+• A. Total status tile under My Work
+• B. Important actions tile under Home
+• C. CMDB feature adoption tile under Insights
+ Correct Answer: B. Important actions tile under the Home tab
+Question 73 of 75
+Choose 2 characteristics/functions of IntegrationHub ETL
+Options:
+• A. Performs discovery data collection
+• B. Integrates third-party data into CMDB or non-CMDB tables
+• C. Imports Microsoft SCCM/Intune data into CMDB
+• D. Uses the IRE to process and integrate data
+ Correct Answers:
+• B. Integrates third-party data into the CMDB or into non-CMDB tables
+• D. Uses the IRE to process and integrate data
+Question 74:
+Metric (Drop-down
+Item) Description (Target Area)
+Duplicate CMDB records that represent the same physical or logical asset
+multiple times
+Required Fields necessary to create or update a CI record in the CMDB
+Orphan CMDB records that no longer maintain their logical or physical
+relationships with other CIs
+Stale CMDB records that are no longer actively updated, but remain stored
+in the database
+Recommended Fields that support the accuracy, completeness, and usability of CI
+records in the CMDB
+Audit Actual values of specified fields are compared to the expected
+values defined in a template
